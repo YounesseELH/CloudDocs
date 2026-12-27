@@ -17,3 +17,4 @@ C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Infrastructure\obj\Debug\net8.
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Infrastructure\obj\Debug\net8.0\ref\CloudDocs.Infrastructure.dll
 C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Infrastructure\bin\Debug\net8.0\CloudDocs.Infrastructure.runtimeconfig.json
 C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Infrastructure\obj\Debug\net8.0\CloudDocs.Infrastructure.genruntimeconfig.cache
+C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Infrastructure\obj\Debug\net8.0\CloudDocs.Infrastructure.sourcelink.json

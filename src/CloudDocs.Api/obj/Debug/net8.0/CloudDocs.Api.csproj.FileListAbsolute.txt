@@ -167,3 +167,4 @@ C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Api\bin\Debug\net8.0\Azure.Cor
 C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Api\bin\Debug\net8.0\Azure.Messaging.ServiceBus.dll
 C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Api\bin\Debug\net8.0\Microsoft.Azure.Amqp.dll
 C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Api\bin\Debug\net8.0\System.Net.ServerSentEvents.dll
+C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Api\obj\Debug\net8.0\CloudDocs.Api.sourcelink.json

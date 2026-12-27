@@ -9,3 +9,4 @@ C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudD
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\refint\CloudDocs.Domain.dll
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.pdb
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\ref\CloudDocs.Domain.dll
+C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.sourcelink.json

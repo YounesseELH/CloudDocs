@@ -13,3 +13,4 @@ C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\C
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\refint\CloudDocs.Application.dll
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.pdb
 C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\ref\CloudDocs.Application.dll
+C:\Users\work\Documents\0\CloudDocs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.sourcelink.json
