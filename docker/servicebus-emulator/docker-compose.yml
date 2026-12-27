@@ -1,0 +1,35 @@
+services:
+  mssql:
+    container_name: clouddocs-sb-sql
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    env_file:
+      - ../../.env
+    environment:
+      ACCEPT_EULA: "Y"
+    networks:
+      - sb-network
+
+  emulator:
+    container_name: clouddocs-servicebus
+    image: mcr.microsoft.com/azure-messaging/servicebus-emulator:latest
+    pull_policy: always
+    depends_on:
+      - mssql
+    env_file:
+      - ../../.env
+    environment:
+      SQL_SERVER: mssql
+      ACCEPT_EULA: "Y"
+      EMULATOR_HTTP_PORT: "5300"
+      SQL_WAIT_INTERVAL: "30"
+    volumes:
+      - "./config.json:/ServiceBus_Emulator/ConfigFiles/Config.json"
+    ports:
+      - "5672:5672"
+      - "5300:5300"
+    networks:
+      - sb-network
+
+networks:
+  sb-network:
+ 

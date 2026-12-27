@@ -1,0 +1,15 @@
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\bin\Debug\net8.0\CloudDocs.Application.deps.json
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\bin\Debug\net8.0\CloudDocs.Application.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\bin\Debug\net8.0\CloudDocs.Application.pdb
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\bin\Debug\net8.0\CloudDocs.Domain.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\bin\Debug\net8.0\CloudDocs.Domain.pdb
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.csproj.AssemblyReference.cache
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.AssemblyInfoInputs.cache
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.AssemblyInfo.cs
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.csproj.CoreCompileInputs.cache
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDoc.934E6428.Up2Date
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\refint\CloudDocs.Application.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\CloudDocs.Application.pdb
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Application\obj\Debug\net8.0\ref\CloudDocs.Application.dll

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CloudDocs.Application/1.0.0": {
+        "dependencies": {
+          "CloudDocs.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CloudDocs.Application.dll": {}
+        }
+      },
+      "CloudDocs.Domain/1.0.0": {
+        "runtime": {
+          "CloudDocs.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CloudDocs.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CloudDocs.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

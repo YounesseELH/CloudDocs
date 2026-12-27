@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.Api", "src\CloudDocs.Api\CloudDocs.Api.csproj", "{0713536A-A842-4044-9C71-D906154BDF20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.Domain", "src\CloudDocs.Domain\CloudDocs.Domain.csproj", "{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.Application", "src\CloudDocs.Application\CloudDocs.Application.csproj", "{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.Infrastructure", "src\CloudDocs.Infrastructure\CloudDocs.Infrastructure.csproj", "{24293529-7812-4890-9F04-E4F85D57DD30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.Worker", "src\CloudDocs.Worker\CloudDocs.Worker.csproj", "{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{76DDEEF9-61AE-4EFC-8D41-92C21450E6F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDocs.UnitTests", "tests\CloudDocs.UnitTests\CloudDocs.UnitTests.csproj", "{DE3222FA-CF56-4065-B1F6-C8854DB3F957}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0713536A-A842-4044-9C71-D906154BDF20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0713536A-A842-4044-9C71-D906154BDF20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0713536A-A842-4044-9C71-D906154BDF20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0713536A-A842-4044-9C71-D906154BDF20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24293529-7812-4890-9F04-E4F85D57DD30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24293529-7812-4890-9F04-E4F85D57DD30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24293529-7812-4890-9F04-E4F85D57DD30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24293529-7812-4890-9F04-E4F85D57DD30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE3222FA-CF56-4065-B1F6-C8854DB3F957}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE3222FA-CF56-4065-B1F6-C8854DB3F957}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE3222FA-CF56-4065-B1F6-C8854DB3F957}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE3222FA-CF56-4065-B1F6-C8854DB3F957}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0713536A-A842-4044-9C71-D906154BDF20} = {AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}
+		{23C59AB1-0E2D-46F3-89A5-84FF1A14C4DF} = {AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}
+		{F1D29E4E-98CD-4282-93B1-D59AD2E0B2BE} = {AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}
+		{24293529-7812-4890-9F04-E4F85D57DD30} = {AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}
+		{F3EA8C0B-B18E-444A-BBAA-586FCBC547CE} = {AB5C9C57-E3B2-471A-9E7B-7D6BABB474E1}
+		{DE3222FA-CF56-4065-B1F6-C8854DB3F957} = {76DDEEF9-61AE-4EFC-8D41-92C21450E6F5}
+	EndGlobalSection
+EndGlobal

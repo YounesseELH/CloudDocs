@@ -1,0 +1,11 @@
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\bin\Debug\net8.0\CloudDocs.Domain.deps.json
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\bin\Debug\net8.0\CloudDocs.Domain.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\bin\Debug\net8.0\CloudDocs.Domain.pdb
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.AssemblyInfoInputs.cache
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.AssemblyInfo.cs
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.csproj.CoreCompileInputs.cache
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\refint\CloudDocs.Domain.dll
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\CloudDocs.Domain.pdb
+C:\Users\work\Documents\0\CloudDOcs\src\CloudDocs.Domain\obj\Debug\net8.0\ref\CloudDocs.Domain.dll
